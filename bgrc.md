@@ -6,6 +6,6 @@ bgrc *is not*: A prescribed or definitive way to do anything; until there are co
 
 ###Documention
 
-[bgbashrc](bgbashrc) - Improvements / suggestions to bashrc
-[bgvimrc](bgvimrc) - Improvements / suggestions to vimrc with some bundled vim plugins
-[Post-login icons](Post-login icons) - Show a character before the prompt upon login based on criteria
+- [bgbashrc](bgbashrc) - Improvements / suggestions to bashrc
+- [bgvimrc](bgvimrc) - Improvements / suggestions to vimrc with some bundled vim plugins
+- [Post-login icons](Post-login icons) - Show a character before the prompt upon login based on criteria
